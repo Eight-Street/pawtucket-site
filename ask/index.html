@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ask Pawtucket | City of Pawtucket (prototype)</title>
+<meta name="description" content="Ask a question about a City service and get an answer from the City&#x27;s own pages, or a person.">
+<link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=9">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="proto-banner" role="note"><strong>Prototype for review.</strong> Not an official City of Pawtucket website. <span class="proto-311"><b>311 demo, sample data:</b> <a href="../city/report-a-problem/">Report a problem</a> <a href="../ask/">Ask</a> <a href="../desk/">Service desk</a> <a href="../desk/#day-100">Day 100</a></span></div>
+<nav class="lang-strip" aria-label="Translate this page"><div class="wrap"><span class="label">Translate this page:</span><a data-lang="en" lang="en" href="#">English</a><a data-lang="es" lang="es" href="#">Español</a><a data-lang="pt" lang="pt" href="#">Português</a><a data-lang="fr" lang="fr" href="#">Français</a><a data-lang="ru" lang="ru" href="#">Русский</a><a data-lang="zh-CN" lang="zh-CN" href="#">中文</a><a data-lang="de" lang="de" href="#">Deutsch</a></div></nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="../"><img class="logo" src="../assets/logo-on-dark.svg" alt="City of Pawtucket, home" width="258" height="60"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../help/">How can we help</a></li><li><a href="../departments/">Departments</a></li><li><a href="../meet-the-mayor/">Meet the Mayor</a></li><li><a href="../get-involved/">Get involved</a></li><li><a href="../news/">News</a></li><li><a class="nav-search" href="../search/"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head ask-head"><div class="wrap"><div class="crumbs"><a href="../">Home</a> / Ask</div><h1>Ask Pawtucket</h1><p>Ask a question the way you'd ask a neighbor. We'll answer from the City's own pages, or get you to a person.</p></div></section>
+<section class="block ask-block"><div class="wrap narrow">
+<div class="chat" id="chat">
+  <div class="chat-log" id="chat-log" aria-live="polite">
+    <div class="chat-empty" id="chat-empty">
+      <p class="chat-hello"><img src="../assets/logo-icon.svg" alt="" width="40" height="40"><span>How can we help you today?</span></p>
+      <div class="chat-starters"><button type="button" class="chip starter" data-q="When is my trash day?">When is my trash day?</button><button type="button" class="chip starter" data-q="There's a big pothole on my street">Pothole on my street</button><button type="button" class="chip starter" data-q="How do I get rid of an old couch?">Get rid of a couch</button><button type="button" class="chip starter" data-q="Is there a snow parking ban?">Snow parking ban</button><button type="button" class="chip starter" data-q="How do I pay my car tax?">Pay my car tax</button></div>
+    </div>
+  </div>
+  <form class="chat-compose" id="chat-form">
+    <label class="sr-only" for="chat-q">Ask a question</label>
+    <textarea id="chat-q" rows="1" placeholder="Ask about a City service…" autocomplete="off"></textarea>
+    <button type="submit" class="chat-send" aria-label="Send"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </form>
+  <p class="chat-foot">Prototype. Answers quote the City's own pages and answers the 311 team has approved, and every answer shows its source. No AI writes them yet, and nothing you type leaves this browser. In an emergency, call 911.</p>
+</div>
+<section class="person" id="person" aria-labelledby="person-h" hidden>
+  <div class="person-head"><h2 id="person-h">Talk to a person</h2><button type="button" class="person-x" aria-label="Close">&times;</button></div>
+  <p><strong>Call City Hall</strong> at <a href="tel:+14017280500">(401) 728-0500</a>.</p>
+  <p class="open-status" data-open="8" data-close="16"><span class="dot" aria-hidden="true"></span><span class="open-text">Monday – Friday, 8 a.m. – 4 p.m.</span></p>
+  <form class="c-form person-form" id="person-form" novalidate>
+    <p>Or leave a message. A real person on the 311 team reads every one and gets back to you, with this chat attached so you don't have to repeat yourself.</p>
+    <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Email or phone<input name="contact" autocomplete="email" required></label></div>
+    <label>Anything to add?<textarea name="msg" rows="2"></textarea></label>
+    <button class="btn" type="submit">Send to the 311 team</button>
+  </form>
+  <div class="person-done" id="person-done" hidden></div>
+</section>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="footer-logo" src="../assets/logo-on-dark.svg" alt="City of Pawtucket" width="300" height="70">
+    <div class="footer-grid">
+      <div>
+        <h3>City Hall</h3>
+        <p>137 Roosevelt Avenue<br>Pawtucket, RI 02860<br><a href="tel:+14017280500">(401) 728-0500</a><br><a href="../city/contact/">Contact us</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Monday – Friday<br>8 a.m. – 4 p.m.</p>
+      </div>
+      <div>
+        <h3>Related sites</h3>
+        <ul>
+          <li><a href="https://pawtucketpolice.com/">Pawtucket Police</a></li>
+          <li><a href="https://www.pawtucketlibrary.org/">Pawtucket Public Library</a></li>
+          <li><a href="https://www.pwsb.org/">Pawtucket Water Supply Board</a></li>
+          <li><a href="https://www.ri.gov/">RI.gov</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js?v=9"></script>
+<script src="../assets/311/config.js"></script>
+<script src="../assets/311/boundary.js"></script>
+<script src="../assets/311/store.js"></script>
+<script src="../assets/311/brain.js"></script>
+<script src="../assets/311/ask.js"></script>
+</body>
+</html>
