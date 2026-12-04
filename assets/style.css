@@ -1,14 +1,16 @@
 /* City of Pawtucket — prototype styles.
-   Palette is a placeholder pending Johnny's logo/graphic direction. */
+   Palette and type follow Johnny Lopes's logo rework (Dec 2026). */
 :root {
-  /* Palette drawn from the Greenman campaign logo */
-  --navy-deep: #121e2e;   /* logo background */
-  --navy: #1c2c42;
-  --gold: #f1b455;        /* logo gear + sun */
-  --gold-dark: #d99a37;
-  --green: #57af67;       /* logo waves */
-  --green-dark: #2e7a3f;  /* text-safe green on light backgrounds */
-  --ink: #121e2e;
+  /* Logo colors: Pawtucket_Logo_ReWork_V1 */
+  --navy-deep: #16283e;   /* logo navy */
+  --navy: #1f3756;
+  --blue: #2a52aa;        /* logo alt background; links */
+  --gold: #f9a727;        /* gear */
+  --gold-dark: #d98b0f;
+  --green: #38b656;       /* waves, tagline */
+  --green-mid: #31914c;   /* lower wave */
+  --green-dark: #26773a;  /* text-safe green on light backgrounds */
+  --ink: #16283e;
   --ink-soft: #4a5566;
   --cream: #fbf8f1;
   --sand: #f3ecdd;
@@ -19,10 +21,10 @@
   --brick-dark: #235f30;
   --river: var(--green);
   --radius: 14px;
-  --shadow: 0 1px 2px rgba(18, 30, 46, .06), 0 6px 20px rgba(18, 30, 46, .08);
+  --shadow: 0 1px 2px rgba(22, 40, 62, .06), 0 6px 20px rgba(22, 40, 62, .08);
   --max: 1120px;
   --font: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --serif: "Montserrat", "Segoe UI", system-ui, sans-serif; /* headings; name kept for existing rules */
 }
 
 * { box-sizing: border-box; }
@@ -199,7 +201,7 @@ a.card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-co
 .hero {
   position: relative;
   background:
-    linear-gradient(90deg, rgba(18,30,46,.94) 0%, rgba(18,30,46,.82) 45%, rgba(18,30,46,.35) 100%),
+    linear-gradient(90deg, rgba(22,40,62,.94) 0%, rgba(22,40,62,.82) 45%, rgba(22,40,62,.35) 100%),
     url("hero-background.jpg") center / cover no-repeat,
     linear-gradient(160deg, var(--navy-deep), var(--navy) 70%, #24402f);
   padding: 72px 0 0;
@@ -215,7 +217,7 @@ a.card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-co
 .hero-portrait .ph { display: none; }
 .hero-portrait.missing .ph {
   display: grid; place-items: center; text-align: center; width: 280px; height: 340px; align-self: end;
-  border: 2px dashed rgba(241,180,85,.6); border-bottom: none; border-radius: 160px 160px 0 0;
+  border: 2px dashed rgba(249,167,39,.6); border-bottom: none; border-radius: 160px 160px 0 0;
   color: var(--gold); font-weight: 600; background: rgba(255,255,255,.04);
 }
 @media (max-width: 820px) {
@@ -235,7 +237,7 @@ a.card:hover { border-color: var(--green); }
 
 .open-status { display: flex; align-items: center; gap: 10px; font-weight: 600; margin: 12px 0 8px; }
 .open-status .dot { width: 11px; height: 11px; border-radius: 50%; background: #9aa3ae; flex: none; }
-.open-status.is-open .dot { background: var(--green); box-shadow: 0 0 0 4px rgba(87,175,103,.2); }
+.open-status.is-open .dot { background: var(--green); box-shadow: 0 0 0 4px rgba(56,182,86,.2); }
 .open-status.is-open { color: var(--green-dark); }
 .open-status.is-closed .dot { background: var(--gold-dark); }
 .open-status.is-closed { color: #7a5413; }
@@ -248,7 +250,7 @@ a.card:hover { border-color: var(--green); }
 .site-footer h3 { color: var(--gold); }
 .note { border-left-color: var(--green); }
 .chip:hover { border-color: var(--green); }
-.finder input:focus { border-color: var(--green-dark); box-shadow: 0 0 0 3px rgba(87,175,103,.25); }
+.finder input:focus { border-color: var(--green-dark); box-shadow: 0 0 0 3px rgba(56,182,86,.25); }
 :focus-visible { outline-color: var(--gold-dark); }
 
 /* v3: real hero photos */
@@ -259,12 +261,12 @@ a.card:hover { border-color: var(--green); }
 @media (max-width: 820px) { .hero-portrait img { width: 220px; } }
 .hero {
   background:
-    linear-gradient(90deg, rgba(18,30,46,.90) 0%, rgba(18,30,46,.70) 42%, rgba(18,30,46,.15) 100%),
+    linear-gradient(90deg, rgba(22,40,62,.90) 0%, rgba(22,40,62,.70) 42%, rgba(22,40,62,.15) 100%),
     url("hero-background.jpg") center 70% / cover no-repeat,
     var(--navy-deep);
 }
 @media (max-width: 820px) {
-  .hero { background: linear-gradient(180deg, rgba(18,30,46,.88) 0%, rgba(18,30,46,.6) 60%, rgba(18,30,46,.3) 100%), url("hero-background.jpg") 30% center / cover no-repeat, var(--navy-deep); }
+  .hero { background: linear-gradient(180deg, rgba(22,40,62,.88) 0%, rgba(22,40,62,.6) 60%, rgba(22,40,62,.3) 100%), url("hero-background.jpg") 30% center / cover no-repeat, var(--navy-deep); }
 }
 
 /* ---- v4: Helena-style need help, city pages, forms, news, letter ---- */
@@ -327,7 +329,7 @@ table.dir td { color: var(--ink-soft); white-space: nowrap; }
 .c-form input:not([type=checkbox]):not([type=radio]), .c-form select, .c-form textarea {
   font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--cream); width: 100%;
 }
-.c-form input:focus, .c-form select:focus, .c-form textarea:focus { outline: none; border-color: var(--green-dark); box-shadow: 0 0 0 3px rgba(87,175,103,.25); background: var(--white); }
+.c-form input:focus, .c-form select:focus, .c-form textarea:focus { outline: none; border-color: var(--green-dark); box-shadow: 0 0 0 3px rgba(56,182,86,.25); background: var(--white); }
 .c-form .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 @media (max-width: 640px) { .c-form .row2 { grid-template-columns: 1fr; } }
 .c-form fieldset { border: none; padding: 0; margin: 0; }
@@ -376,3 +378,24 @@ table.dir td { color: var(--ink-soft); white-space: nowrap; }
 .need-help .open-status.is-open { color: var(--green-dark); }
 .need-help .open-status.is-closed { color: #7a5413; }
 .site-footer { border-top: 4px solid var(--gold); }
+
+/* v6: Johnny's logo rework — logo lockup, Montserrat headings, logo palette */
+a { color: var(--blue); }
+a:hover { color: var(--navy-deep); }
+.wordmark { padding: 6px 0; }
+.wordmark img.logo { display: block; height: 60px; width: auto; }
+@media (max-width: 900px) { .wordmark img.logo { height: 46px; } }
+.site-header .wrap { min-height: 80px; }
+.lang-strip { background: #0f1d2e; }
+.footer-logo { display: block; height: 64px; width: auto; margin: 0 0 28px; }
+.footer-bottom { border-top-color: #2a3f5c; }
+h1, h2, h3, .hero h1, .page-head h1, .section-head h2, .help-band h2, .need-help h2, .group-title, .prose h2, .c-sec h2, .c-aside h2, .list-h, .thanks h2, .thanks h3 {
+  font-family: var(--serif); letter-spacing: -0.01em;
+}
+.hero h1, .page-head h1 { font-weight: 800; letter-spacing: -0.02em; }
+.hero .eyebrow, .site-footer h3, .c-aside h3 { font-family: var(--serif); font-weight: 700; }
+.card h3, .action .a-t { font-family: var(--serif); font-weight: 700; font-size: 18px; }
+.welcome blockquote { font-family: var(--font); font-size: 23px; }
+.crumbs a { color: #ffc766 !important; }
+.main-nav a[aria-current="page"] { color: var(--gold); }
+.finder input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(42,82,170,.2); }

@@ -18,7 +18,7 @@ The *feel* of Phase 1: a reskin of the current site built around hospitality. Re
 
 ## Placeholders
 
-- The colors and the "P" wordmark are placeholders until Johnny's logo direction comes in
+- Logo, colors and heading type follow Johnny Lopes's logo rework (`Pawtucket_Logo_ReWork_V1`, Dec 2). The SVGs in `assets/logo-*.svg` were traced from his PDF; swap in his own SVG exports when he has them
 - The portrait is a placeholder
 - The welcome note and bio are drafts for the Mayor-elect's review
 - "Translate this page" opens the page through Google Translate
