@@ -116,7 +116,7 @@
             r.status = "Closed";
             r.notes.push({ at: r.closed, by: r.assignee, text: CLOSE[tid], public: true });
             if (R() < 0.42) {
-              var q = 3.4 + 1.1 * p + (R() - 0.5) * 1.8 - (closeH > t.targetHours * 1.5 ? 0.8 : 0);
+              var q = 3.8 + 0.8 * p + (R() - 0.5) * 1.8 - (closeH > t.targetHours * 1.5 ? 0.8 : 0);
               r.rating = Math.max(1, Math.min(5, Math.round(q)));
             }
           }
